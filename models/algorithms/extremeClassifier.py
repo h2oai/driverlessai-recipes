@@ -103,7 +103,7 @@ class ExtremeClassifierModel:
         )
         y_hashed = hashL.fit_transform(y_)
 
-        # Models - Binary classifiers trained on all samples on binned orignal classes
+        # Models - Binary classifiers trained on all samples on binned original classes
         models = []
         if isinstance(self, ExtremeClassifierLGBMModel):
             objective = 'binary'

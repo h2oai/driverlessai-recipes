@@ -25,7 +25,7 @@ class EBMModel(CustomModel):
         "Yin Lou, Rich Caruana, Johannes Gehrke, and Giles Hooker (2013). "
         "Accurate intelligible models with pairwise interactions. In The 19th ACM "
         "SIGKDD International Conference on Knowledge Discovery and Data Mining, "
-        "KDD 2013, Chicago, IL, USA, August 11-14, 2013, pages 623â631, 2013. "
+        "KDD 2013, Chicago, IL, USA, August 11-14, 2013, pages 623-631, 2013. "
         "doi: 10.1145/2487575.2487579. URL https://doi.org/10.1145/2487575.2487579."
         "EBM: "
         "H. Nori, S. Jenkins, P. Koch, and R. Caruana (2019). InterpretML: A "
