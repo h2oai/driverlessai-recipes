@@ -43,7 +43,7 @@ class TransactionalToIID(CustomData):
 
     @staticmethod
     def make_transactions():
-        """ Helper to creates transactional data if used as data creation recipe"""
+        """ Helper to create transactional data if used as data creation recipe"""
         np.random.seed(15)
 
         # create a list of random timestamps
@@ -133,7 +133,7 @@ class TransactionalToIID(CustomData):
 
         del X_pd[y_enc]  # delete temporary binary response column
 
-        # delete grouping column, since have all aggregations already in iid form
+        # delete grouping column, since we have all aggregations already in iid form
         del X_pd[col_group]
         del X[col_group]
 
